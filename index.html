@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Four Box 4U — Món Quà Nhỏ Tặng Hằng</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Mali:wght@500;600;700&family=Nunito:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <!-- Subtle paper grain overlay -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Browser-window-inspired outer frame -->
+  <div class="scrapbook-window">
+    <header class="window-chrome" aria-label="Thanh tiêu đề">
+      <div class="window-dots" aria-hidden="true">
+        <span class="dot dot-rose"></span>
+        <span class="dot dot-pink"></span>
+        <span class="dot dot-cream"></span>
+      </div>
+      <div class="window-address">
+        <span class="window-heart" aria-hidden="true">♥</span>
+        <span>four-box-4u.gift / tang-hang</span>
+      </div>
+      <div class="window-badge">Lớp 12</div>
+    </header>
+
+    <main class="window-body">
+      <!-- ==================== WELCOME SCREEN ==================== -->
+      <section id="welcome-screen" class="screen screen--active" aria-labelledby="welcome-title">
+        <!-- Botanical illustrations on both sides -->
+        <div class="botanical botanical--left" aria-hidden="true" data-illustration="botanical-left"></div>
+        <div class="botanical botanical--right" aria-hidden="true" data-illustration="botanical-right"></div>
+
+        <!-- Tiny floating doodles -->
+        <span class="doodle doodle-star-1" aria-hidden="true">✦</span>
+        <span class="doodle doodle-star-2" aria-hidden="true">✿</span>
+        <span class="doodle doodle-heart-1" aria-hidden="true">♡</span>
+
+        <div class="welcome-card">
+          <div class="welcome-cat-wrap" aria-hidden="true" data-illustration="welcome-cat"></div>
+
+          <p class="welcome-tag handwritten">một món quà kỷ yếu nho nhỏ</p>
+          <h1 id="welcome-title" class="welcome-title" data-content="welcome.title">Chào Hằng!</h1>
+          <p class="welcome-question" data-content="welcome.question">Cậu có muốn mở món quà nhỏ này không?</p>
+          <p class="welcome-subtitle" data-content="welcome.subtitle">Một bất ngờ nho nhỏ được chuẩn bị riêng cho Hằng sau buổi chụp kỷ yếu.</p>
+
+          <div id="welcome-actions" class="welcome-actions">
+            <button id="btn-yes" type="button" class="btn btn--primary" data-content="welcome.yesLabel">
+              MỞ QUÀ NHA
+            </button>
+            <button id="btn-no" type="button" class="btn btn--secondary" data-content="welcome.noLabel">
+              ĐỂ SAU NHÉ
+            </button>
+          </div>
+
+          <!-- Playful response shown when NO THANKS is clicked -->
+          <div id="no-thanks-panel" class="no-thanks-panel" hidden aria-live="polite">
+            <div class="no-thanks-note">
+              <p class="no-thanks-msg handwritten" data-content="welcome.noThanksMessage">
+                Cậu chắc chưa đó? Bên trong có điều dễ thương đang chờ Hằng nè!
+              </p>
+              <p class="no-thanks-hint" data-content="welcome.noThanksHint">
+                Xem thử một chút thôi — có cả bé mèo đang cổ vũ cho cậu nữa đó.
+              </p>
+              <div class="no-thanks-actions">
+                <button id="btn-retry-yes" type="button" class="btn btn--primary" data-content="welcome.retryLabel">
+                  THÔI ĐƯỢC RỒI, MỞ NÈ!
+                </button>
+                <button id="btn-back-welcome" type="button" class="btn btn--ghost">
+                  Hỏi lại cậu nhé
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== MAIN GIFT DASHBOARD ==================== -->
+      <section id="dashboard-screen" class="screen" hidden aria-labelledby="dashboard-heading">
+        <!-- Top Scrapbook Header -->
+        <header class="dashboard-header">
+          <div class="washi-tape washi-tape--header" aria-hidden="true"></div>
+          <div class="header-text">
+            <span class="occasion-pill handwritten" data-content="occasion">Kỷ yếu lớp 12</span>
+            <h1 id="dashboard-heading" class="dashboard-title" data-content="dashboard.heading">Four Box 4U</h1>
+            <p class="dashboard-subtitle" data-content="dashboard.subtitle">Một món quà nhỏ đang chờ Hằng khám phá.</p>
+          </div>
+          <button id="btn-return-welcome" type="button" class="mini-back-btn" title="Về trang đầu">
+            ← Trang đầu
+          </button>
+        </header>
+
+        <!-- Main Collage Area: 2x2 Gift Cards + Right-Side Decorative Area -->
+        <div class="dashboard-collage">
+          <div id="gift-grid" class="gift-grid" role="list" aria-label="Bốn hộp quà">
+            <!-- Rendered by js/app.js from data/content.js -->
+          </div>
+
+          <!-- Decorative Right-Side Area -->
+          <aside class="side-scrapbook" aria-label="Bó hoa và phong thư trang trí">
+            <div class="side-bouquet" aria-hidden="true" data-illustration="bouquet"></div>
+
+            <div class="side-envelope" aria-hidden="true" data-illustration="large-envelope"></div>
+
+            <article class="side-note-card">
+              <div class="washi-tape washi-tape--note" aria-hidden="true"></div>
+              <h2 class="side-note-title handwritten" data-content="dashboard.sideNoteTitle">Bông hoa nhỏ tặng cậu</h2>
+              <p class="side-note-body" data-content="dashboard.sideNoteText">
+                Chúc Hằng sau buổi chụp kỷ yếu hôm qua vẫn còn thật nhiều niềm vui và giữ mãi những khoảnh khắc xinh đẹp nhé.
+              </p>
+              <span class="side-note-sign handwritten">♥ gửi Hằng</span>
+            </article>
+          </aside>
+        </div>
+
+        <!-- Bottom Scrapbook Strip -->
+        <section class="polaroid-strip-section" aria-label="Dải ảnh kỷ niệm">
+          <div class="strip-label handwritten">những mảnh kỷ niệm nho nhỏ ✿</div>
+          <p id="strip-checkin-hint" class="checkin-hint" data-content="dashboard.checkinHint">
+            Kéo thả ảnh hoặc bấm để tải ảnh lên, tự tạo cho mình 1 góc check-in thật xinh nha Hằng!
+          </p>
+          <div id="polaroid-strip" class="polaroid-strip">
+            <!-- Rendered by js/app.js -->
+          </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="dashboard-footer">
+          <p class="footer-message handwritten" data-content="dashboard.footerMessage">
+            Mở một chiếc hộp. Nhận một điều bất ngờ. Dành riêng cho cậu.
+          </p>
+        </footer>
+      </section>
+
+      <!-- ==================== BOX DETAIL SECTION ==================== -->
+      <section id="box-detail-screen" class="screen" hidden aria-labelledby="detail-title">
+        <div class="detail-topbar">
+          <button id="btn-back-dashboard" type="button" class="btn btn--secondary btn--small">
+            ← Quay lại Four Box 4U
+          </button>
+          <div class="detail-nav-pills" id="detail-nav-pills" aria-label="Chuyển hộp quà">
+            <!-- Rendered by js/app.js -->
+          </div>
+        </div>
+
+        <article id="detail-paper" class="detail-paper">
+          <!-- Rendered dynamically when a box is opened -->
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="data/content.js"></script>
+  <script src="js/illustrations.js"></script>
+  <script src="js/photoSlots.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

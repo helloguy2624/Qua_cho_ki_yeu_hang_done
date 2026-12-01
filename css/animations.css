@@ -1,0 +1,80 @@
+/* ==========================================================================
+   Four Box 4U — Gentle Scrapbook Animations
+   ========================================================================== */
+
+@keyframes catBob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+@keyframes catBlink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  96% { transform: scaleY(0.12); }
+}
+
+@keyframes tailWag {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(7deg); }
+}
+
+@keyframes heartFloat {
+  0%, 100% { transform: translateY(0) scale(1); opacity: 0.9; }
+  50% { transform: translateY(-4px) scale(1.1); opacity: 1; }
+}
+
+@keyframes screenFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gentleSway {
+  0%, 100% { transform: rotate(-1deg); }
+  50% { transform: rotate(1.5deg); }
+}
+
+.svg-cat {
+  animation: catBob 3.4s ease-in-out infinite;
+}
+
+.cat-eyes {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: catBlink 4.2s ease-in-out infinite;
+}
+
+.cat-tail {
+  transform-box: fill-box;
+  transform-origin: left bottom;
+  animation: tailWag 2.8s ease-in-out infinite;
+}
+
+.cat-heart {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: heartFloat 2.4s ease-in-out infinite;
+}
+
+.botanical {
+  animation: gentleSway 6s ease-in-out infinite;
+}
+
+.screen--entering {
+  animation: screenFadeIn 0.38s ease forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .svg-cat,
+  .cat-eyes,
+  .cat-tail,
+  .cat-heart,
+  .botanical,
+  .screen--entering {
+    animation: none !important;
+  }
+}
